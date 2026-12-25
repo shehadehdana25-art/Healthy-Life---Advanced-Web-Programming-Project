@@ -5,4 +5,5 @@ node_modules/
 dist/
 build/
 *.sql
-*.log
+!/database.sql
+*.logs
