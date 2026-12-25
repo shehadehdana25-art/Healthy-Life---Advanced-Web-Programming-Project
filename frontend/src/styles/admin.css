@@ -1,0 +1,60 @@
+.admin-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f9f5;
+    font-family: Arial, sans-serif;
+}
+
+.admin-welcome {
+    background: #d9efdf;
+    padding: 35px;
+    margin: 30px 5%;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.admin-welcome h1 {
+    color: #215c3b;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.admin-welcome p {
+    color: #52745a;
+    font-size: 18px;
+}
+
+.admin-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 20px 5%;
+}
+
+.admin-card {
+    background: white;
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-card span {
+    font-size: 45px;
+}
+
+.admin-card h2 {
+    color: #215c3b;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.admin-card p {
+    color: #666;
+    font-size: 16px;
+}
