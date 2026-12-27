@@ -19,7 +19,7 @@ function Login() {
         try {
 
             const res = await fetch(
-                "http://localhost:5000/api/login",
+                "https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/login",
                 {
                     method: "POST",
                     headers: {

@@ -28,7 +28,7 @@ function BMI() {
 
             const token = sessionStorage.getItem("token");
 
-            const res = await fetch("http://localhost:5000/api/bmi", {
+            const res = await fetch("https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/bmi", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",

@@ -8,7 +8,7 @@ function Calories() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/calories")
+    fetch("https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/calories")
       .then((res) => {
         if (!res.ok) {
           throw new Error("Failed to load calories");

@@ -10,7 +10,7 @@ function Diet() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/diet_plans")
+    fetch("https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/diet_plans")
       .then((res) => {
         if (!res.ok) {
           throw new Error("Failed to load diet plans");

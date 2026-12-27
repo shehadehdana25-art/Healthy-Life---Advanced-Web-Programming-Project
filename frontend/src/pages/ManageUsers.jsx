@@ -18,7 +18,7 @@ function ManageUsers() {
                 const token = sessionStorage.getItem("token");
 
                 const res = await fetch(
-                    "http://localhost:5000/api/admin/users",
+                    "https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/admin/users",
                     {
                         headers: {
                             Authorization: "Bearer " + token

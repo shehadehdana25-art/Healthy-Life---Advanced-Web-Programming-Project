@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate, Outlet } from "react-router-dom";
+import {  HashRouter, Routes, Route, Navigate, Outlet } from "react-router-dom";
 import Main from "./pages/Main";
 import Home from "./pages/Home";
 import Calories from "./pages/Calories";
@@ -50,7 +50,7 @@ function App() {
 
     return (
 
-        <BrowserRouter>
+        <HashRouter>
 
             <Routes>
 
@@ -92,7 +92,7 @@ function App() {
 
             </Routes>
 
-        </BrowserRouter>
+        </ HashRouter>
 
     );
 }

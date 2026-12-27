@@ -13,7 +13,7 @@ function ManageCalories() {
     const [error, setError] = useState("");
     const [message, setMessage] = useState("");
 
-    const API = "http://localhost:5000/api/calories";
+    const API = "https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/calories";
     const token = sessionStorage.getItem("token");
 
     // READ

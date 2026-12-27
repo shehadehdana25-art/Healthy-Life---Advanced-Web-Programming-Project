@@ -16,7 +16,7 @@ export default function ManageDietPlans() {
     const [error, setError] = useState("");
     const [message, setMessage] = useState("");
 
-    const API = "http://localhost:5000/api/diet_plans";
+    const API = "https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/diet_plans";
     const token = sessionStorage.getItem("token");
 
     // READ
