@@ -11,12 +11,15 @@ The application provides different functionalities for regular users and adminis
 - React.js
 - HTML and CSS
 - JavaScript
+- Vite
 - Node.js
 - Express.js
 - MySQL / XAMPP
 - JWT Authentication
 - Bcrypt
 - Git and GitHub
+- GitHub Pages
+- Railway
 
 ## User Features
 
@@ -46,7 +49,7 @@ The database contains four tables:
 - calories
 - diet_plans
 
-The BMI table is related to the users table through the user_id foreign key.
+The BMI table is related to the users table through the `user_id` foreign key.
 
 ## Installation and Setup
 
@@ -54,15 +57,15 @@ The BMI table is related to the users table through the user_id foreign key.
 
 Clone or download the project from GitHub.
 
-### 2. Database Setup
+### 2. Database Setup (For Local Backend)
 
 - Open XAMPP.
 - Start Apache and MySQL.
 - Open http://localhost/phpmyadmin.
-- Import the provided database.sql file into a fresh database setup.
+- Import the provided `database.sql` file into a fresh database setup.
 - The healthy_life database and its tables will be created.
 
-### 3. Backend Setup
+### 3. Backend Setup (Local)
 
 Open a terminal inside the backend folder and run:
 
@@ -70,9 +73,9 @@ Open a terminal inside the backend folder and run:
 npm install
 ```
 
-Create a .env file using .env.example as a template.
+Create a `.env` file using `.env.example` as a template.
 
-Set JWT_SECRET to your own secure secret key.
+Set `JWT_SECRET` to your own secure secret key.
 
 Start the backend:
 
@@ -80,7 +83,7 @@ Start the backend:
 node --env-file=.env index.js
 ```
 
-The backend runs on http://localhost:5000.
+The local backend runs on http://localhost:5000.
 
 ### 4. Frontend Setup
 
@@ -93,11 +96,15 @@ npm run dev
 
 Open the local URL displayed in the terminal.
 
+The frontend is configured to connect to the deployed Railway backend by default.
+
+To use the local backend and XAMPP database, replace the Railway API base address in the frontend source files with http://localhost:5000.
+
 ### 5. Admin Account Setup
 
 Register a new account through the website.
 
-Open the users table in phpMyAdmin and change the role of your newly registered account from user to admin.
+Using the corresponding MySQL database (Railway MySQL for the deployed website or phpMyAdmin for the local setup), change the role of the registered account from `user` to `admin`.
 
 Log in again to access the admin dashboard.
 
@@ -113,14 +120,72 @@ Log in again to access the admin dashboard.
 
 ## Deployment
 
-- Frontend: GitHub Pages (planned)
-- Backend: Online hosting (planned)
-- Database: Online MySQL database (planned)
+- Frontend: GitHub Pages
+- Backend: Railway
+- Database: Railway MySQL
+
+The deployed application can be accessed online without installing XAMPP or running the backend locally, provided the hosting services remain active.
+
+## Live Website
+
+https://shehadehdana25-art.github.io/Healthy-Life---Advanced-Web-Programming-Project/
+
+## Backend API
+
+https://healthy-life-advanced-web-programming-project-production.up.railway.app/api/calories
+
+## GitHub Repository
+
+https://github.com/shehadehdana25-art/Healthy-Life---Advanced-Web-Programming-Project
 
 ## Screenshots
 
-Application screenshots will be added after final testing.
+### Homepage
+
+![Homepage](screenshots/homepage.jpeg)
+
+### Registration Page
+
+![Registration](screenshots/registration.jpeg)
+
+### Login Page
+
+![Login](screenshots/login.jpeg)
+
+### User Dashboard
+
+![User Dashboard](screenshots/dashboard.jpeg)
+
+### BMI Calculator
+
+![BMI Calculator](screenshots/bmi.jpeg)
+
+### Calories Page
+
+![Calories](screenshots/calories.jpeg)
+
+### Diet Plans
+
+![Diet Plans](screenshots/diet.jpeg)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/dashboardadmin.jpeg)
+
+### Manage Users
+
+![Manage Users](screenshots/manageusers.jpeg)
+
+### Manage Calories
+
+![Manage Calories](screenshots/managecalories.jpeg)
+
+### Manage Diet Plans
+
+![Manage Diet Plans](screenshots/managedietplans.jpeg)
 
 ## Conclusion
 
 Healthy Life demonstrates the integration of a React frontend, Node.js backend and MySQL database. The project provides authentication, database management, CRUD operations and role-based access control.
+
+The application is deployed online using GitHub Pages and Railway.
