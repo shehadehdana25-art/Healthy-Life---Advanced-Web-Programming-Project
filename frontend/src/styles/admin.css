@@ -24,6 +24,27 @@
     font-size: 18px;
 }
 
+/* Back to Admin Dashboard */
+
+.admin-welcome a {
+    display: inline-block;
+    background: #215c3b;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.admin-welcome a:hover {
+    background: #39774a;
+    color: white;
+    text-decoration: none;
+}
+
 .admin-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -57,4 +78,21 @@
 .admin-card p {
     color: #666;
     font-size: 16px;
+}
+
+/* Calories input design */
+
+.admin-page input[type="number"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.admin-page input[type="number"]:focus {
+    border-color: #4caf50;
+    outline: none;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
 }
